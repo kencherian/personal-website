@@ -112,6 +112,22 @@ export const PROJECTS: Project[] = [
     ],
     iconType: 'exe',
   },
+  {
+    id: 'cve-labs',
+    title: 'cve-labs',
+    category: 'Cybersecurity',
+    description: 'Standardized vulnerability research and detection engineering repository covering Spring4Shell, Cacti Command Injection, and Laravel Ignition RCE.',
+    repoUrl: 'https://github.com/kencherian/cve-labs',
+    tags: ['CVE Research', 'Sigma Rules', 'Detection Engineering', 'Python', 'Linux'],
+    fileSize: '2,450 KB',
+    dateModified: '08/21/1998 09:40 AM',
+    highlights: [
+      'Reproducible lab environments organized with CVE-YYYY-NNNNN-slug folders',
+      'Custom Sigma detection rules, application logs, and exploitation scripts',
+      'Detailed 14-section technical reports documenting root cause and mitigation',
+    ],
+    iconType: 'exe',
+  },
 
   // 2. Full-Stack
   {
