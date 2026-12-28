@@ -1,4 +1,4 @@
-# KEN_OS — Personal Website & Retro Portfolio
+# KEN_OS — Personal Website
 
 An interactive, **Windows 98–inspired desktop OS portfolio** built with React, TypeScript, and Vite. Navigate a nostalgic desktop environment complete with draggable windows, a functional Start Menu, taskbar, custom themes, retro sound effects, and built-in mini-apps—plus a toggleable **Classic Resume View** for recruiters who want everything in one scrollable page.
 
